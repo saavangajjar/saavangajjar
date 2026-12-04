@@ -40,7 +40,7 @@
     <tspan x="420" y="112" class="key">Host:</tspan><tspan class="dot"> .................. </tspan><tspan class="val">Aspire Software Consultancy</tspan>
     <tspan x="420" y="132" class="key">Kernel:</tspan><tspan class="dot"> ........................ </tspan><tspan class="val">Full-Stack Engineer</tspan>
     <tspan x="420" y="152" class="key">Location:</tspan><tspan class="dot"> ......................... </tspan><tspan class="val">Bangalore, India</tspan>
-    <tspan x="420" y="172" class="key">Project:</tspan><tspan class="dot"> ........ </tspan><tspan class="val">ASC HRMS (Angular 16+ / .NET Core)</tspan>
+    <tspan x="420" y="172" class="key">Current Project:</tspan><tspan class="dot"> ........ </tspan><tspan class="val">ASC HRMS (Angular 16+ / .NET Core)</tspan>
     <tspan x="420" y="206" class="key">Languages:</tspan><tspan class="dot"> ..................... </tspan><tspan class="val">TypeScript, C#, SQL</tspan>
     <tspan x="420" y="226" class="key">Frontend:</tspan><tspan class="dot"> .................. </tspan><tspan class="val">Angular, React, Next.js</tspan>
     <tspan x="420" y="246" class="key">Backend:</tspan><tspan class="dot"> .............. </tspan><tspan class="val">.NET Core, EF Core, REST API</tspan>
