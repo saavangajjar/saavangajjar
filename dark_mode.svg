@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="'Fira Code', 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" width="985px" height="530px" font-size="15px">
+  <style>
+    .key { fill: #ffa657; }
+    .val { fill: #c9d1d9; }
+    .dot { fill: #484f58; }
+    .hdr { fill: #58a6ff; font-weight: 600; }
+    text, tspan { white-space: pre; }
+  </style>
+  <rect width="985px" height="530px" fill="#161b22" rx="15"/>
+  <text x="28" y="48" fill="#c9d1d9" font-size="14px">
+    <tspan x="28" y="48">                 *#**#%#              </tspan>
+    <tspan x="28" y="67">             -***#%%%%%%%###          </tspan>
+    <tspan x="28" y="86">        - -+****#######%%%%##         </tspan>
+    <tspan x="28" y="105">        :=+* ::::----====+*%#         </tspan>
+    <tspan x="28" y="124">         ++- ..::::-----===+%#=       </tspan>
+    <tspan x="28" y="143">        -=-  .:::::-------===#%=      </tspan>
+    <tspan x="28" y="162">        --   .:::::------===+#%=      </tspan>
+    <tspan x="28" y="181">        :    :=***+==--=====+##       </tspan>
+    <tspan x="28" y="200">            -= =##*=-+*#****++=       </tspan>
+    <tspan x="28" y="219">      .:-  :: =***=-:###%%++=+        </tspan>
+    <tspan x="28" y="238">     :=.:  ..::::-..:+=+#*#+++        </tspan>
+    <tspan x="28" y="257">     :--+   .::=-:..:==----==*+       </tspan>
+    <tspan x="28" y="276">      ::.  :-=+-:+*=+++*=--==++       </tspan>
+    <tspan x="28" y="295">        :.:-=+#==++*#%%**++++*=       </tspan>
+    <tspan x="28" y="314">       : ..:-*=:-==++##%%+*++=        </tspan>
+    <tspan x="28" y="333">       :  ::--::-=++=+++#*+=-         </tspan>
+    <tspan x="28" y="352">       :  :-- :::--==+*+***           </tspan>
+    <tspan x="28" y="371">    =###%..::==++**+*####             </tspan>
+    <tspan x="28" y="390">:+###%#%#%..::-=*%%%%%%%#*            </tspan>
+    <tspan x="28" y="409">#####*##+-.::-==*#%%%##**@@@@*        </tspan>
+    <tspan x="28" y="428">#####%#%#:.::--=**##****@@@@@@@@%%#%* </tspan>
+    <tspan x="28" y="447">%%##%%###=-:--==++*****@@@@@@@@@%%%@%%</tspan>
+    <tspan x="28" y="466">%%##%###%#---===++****@@@@@@@@@%%%%@%%</tspan>
+    <tspan x="28" y="485">%%%#%%%#%%%------=+*%@@@@@@%%@%%%%%@%%</tspan>
+  </text>
+  <text x="420" y="58" fill="#c9d1d9">
+    <tspan x="420" y="58" class="hdr">saavangajjar@github</tspan><tspan class="dot"> ———————————————————————————————</tspan>
+    <tspan x="420" y="92" class="key">OS:</tspan><tspan class="dot"> ................................. </tspan><tspan class="val">Windows, Linux</tspan>
+    <tspan x="420" y="112" class="key">Host:</tspan><tspan class="dot"> .................. </tspan><tspan class="val">Aspire Software Consultancy</tspan>
+    <tspan x="420" y="132" class="key">Kernel:</tspan><tspan class="dot"> ........................ </tspan><tspan class="val">Full-Stack Engineer</tspan>
+    <tspan x="420" y="152" class="key">Location:</tspan><tspan class="dot"> ......................... </tspan><tspan class="val">Bangalore, India</tspan>
+    <tspan x="420" y="172" class="key">Project:</tspan><tspan class="dot"> ........ </tspan><tspan class="val">ASC HRMS (Angular 16+ / .NET Core)</tspan>
+    <tspan x="420" y="206" class="key">Languages:</tspan><tspan class="dot"> ..................... </tspan><tspan class="val">TypeScript, C#, SQL</tspan>
+    <tspan x="420" y="226" class="key">Frontend:</tspan><tspan class="dot"> .................. </tspan><tspan class="val">Angular, React, Next.js</tspan>
+    <tspan x="420" y="246" class="key">Backend:</tspan><tspan class="dot"> .............. </tspan><tspan class="val">.NET Core, EF Core, REST API</tspan>
+    <tspan x="420" y="266" class="key">DevOps:</tspan><tspan class="dot"> ..................... </tspan><tspan class="val">Azure, Docker, Jenkins</tspan>
+    <tspan x="420" y="300" class="hdr">- Contact</tspan><tspan class="dot"> —————————————————————————————————————————</tspan>
+    <tspan x="420" y="320" class="key">Website:</tspan><tspan class="dot"> .................... </tspan><tspan class="val">www.saavangajjardev.in</tspan>
+    <tspan x="420" y="340" class="key">LinkedIn:</tspan><tspan class="dot"> .................... </tspan><tspan class="val">in/saavan-g-5198b81a7</tspan>
+    <tspan x="420" y="374" class="hdr">- Focus</tspan><tspan class="dot"> ———————————————————————————————————————————</tspan>
+    <tspan x="420" y="394" class="key">Working On:</tspan><tspan class="dot"> ..... </tspan><tspan class="val">Cloud HRMS (Onboarding to Payroll)</tspan>
+    <tspan x="420" y="414" class="key">Collaborate:</tspan><tspan class="dot"> ......... </tspan><tspan class="val">Full-Stack, Open Source, SaaS</tspan>
+    <tspan x="420" y="434" class="key">Learning:</tspan><tspan class="dot"> .... </tspan><tspan class="val">Micro-Frontends, Cloud-Native, Docker</tspan>
+    <tspan x="420" y="454" class="key">Ask Me:</tspan><tspan class="dot"> ............... </tspan><tspan class="val">Angular, .NET Core, ERP/HRMS</tspan>
+  </text>
+</svg>
